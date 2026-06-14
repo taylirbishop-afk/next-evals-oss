@@ -9,7 +9,7 @@
     "export-results": "tsx scripts/export-results.ts"
   },
   "devDependencies": {
-    "tsx": "^4.19.0",
+    "tsx": "^4.22.4",
     "typescript": "^5.6.0"
   },
   "dependencies": {
